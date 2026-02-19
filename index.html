@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stock Market Dashboard (Static)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>📊 Stock Market Dashboard</h1>
+
+<div class="search-box">
+  <input type="text" id="symbolInput" placeholder="Enter Stock Symbol (AAPL, TSLA)">
+  <button onclick="searchStock()">Search</button>
+</div>
+
+<div class="card">
+  <h2 id="stockName">-</h2>
+  <p>Live Price: <span id="price">$0.00</span></p>
+  <p>Change: <span id="change">0.00</span></p>
+  <p>Trend: <span id="trend">Neutral</span></p>
+</div>
+
+<canvas id="stockChart"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
+
